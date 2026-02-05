@@ -63,6 +63,45 @@ Este repositorio contiene el desarrollo completo de un plan de continuidad del n
 **Herramientas:**
 - `4_it_disaster_recovery.py` - Sistema de respaldo automático con política de retención
 
+### 5. 🏢 FACILITIES MANAGEMENT
+- ✅ Monitoreo de variables ambientales (Temperatura, Humedad)
+- ✅ Control de consumo energético y ocupación
+- ✅ Seguimiento de mantenimiento preventivo de equipos críticos (UPS, HVAC)
+- ✅ Generación de Dashboard interactivo con Plotly
+- ✅ Alertas de estado de instalaciones
+
+**Herramientas:**
+- `5_facilities_management.py` - Dashboard interactivo de monitoreo de instalaciones críticas
+
+### 6. 🚨 INCIDENT MANAGEMENT
+- ✅ Ciclo de vida de incidentes basado en ITIL
+- ✅ Matriz de clasificación y priorización automática
+- ✅ Gestión de SLAs (Acuerdos de Nivel de Servicio)
+- ✅ Escalamiento automático de incidentes críticos
+- ✅ Generación de métricas y KPIs de desempeño
+
+**Herramientas:**
+- `6_incident_management.py` - Sistema de gestión de incidentes, tickets y cumplimiento de SLA
+
+### 7. 📡 IT & TELECOMS TECHNOLOGY
+- ✅ Monitoreo continuo de disponibilidad de red (Ping)
+- ✅ Verificación de estado de servidores críticos y enlaces
+- ✅ Cálculo de uptime y disponibilidad histórica
+- ✅ Sistema de alertas ante caída de servicios
+- ✅ Reportes de cumplimiento de disponibilidad
+
+**Herramientas:**
+- `7_it_telecoms_technology.py` - Monitor de disponibilidad de infraestructura de red
+
+### 8. 🆘 CRISIS MANAGEMENT
+- ✅ Protocolos de activación de comité de crisis
+- ✅ Niveles de severidad y canales de comunicación definidos
+- ✅ Simulación de escenarios de desastre (Ransomware, Incendio, etc.)
+- ✅ Generación automática de notificaciones a stakeholders
+- ✅ Bitácora (Log) de auditoría de crisis
+
+**Herramientas:**
+- `8_connection_with_it_telecoms_technology.py` - Simulador de alertas de crisis y activación de comités
 ---
 
 ## 🚀 Instalación y Uso
@@ -84,10 +123,10 @@ cd business-continuity-planning
 
 # Opción 1: Instalar con apt (Ubuntu/Debian) 
 sudo apt update
-sudo apt install python3-nmap python3-pandas
+sudo apt install python3-nmap python3-pandas python3-plotly
 
 # Opción 2: Instalar con pip
-pip install -r requirements.txt
+pip install pandas plotly python-nmap
 
 # Instalar nmap (requerido para el scanner de vulnerabilidades)
 sudo apt install nmap  # Linux/Ubuntu
@@ -100,5 +139,6 @@ brew install nmap      # macOS
 # Verificar que las librerías están instaladas
 python3 -c "import nmap; print('python-nmap OK')"
 python3 -c "import pandas; print('pandas OK')"
+python3 -c "import plotly; print('plotly OK')"
 python3 -c "import json; print('json OK')"
 ```
